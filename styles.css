@@ -76,7 +76,7 @@ button:hover
   padding: 3% 20%;
   display: flex;
   flex-direction: column;
-  background-image: url(../Version_0.0.1/xerox.png);
+  background-image: url(xerox.png);
   background-repeat: no-repeat;
   border-radius: 30px;
   background-size: 100% 100%;
@@ -88,7 +88,7 @@ button:hover
   padding: 3% 20%;
   display: flex;
   flex-direction: column;
-  background-image: url(../Version_0.0.1/tailor.png);
+  background-image: url(tailor.png);
   background-repeat: no-repeat;
   border-radius: 30px;
   background-size: 100% 100%;
@@ -100,7 +100,7 @@ button:hover
   padding: 3% 20%;
   display: flex;
   flex-direction: column;
-  background-image: url(../Version_0.0.1/general.png);
+  background-image: url(general.png);
   background-repeat: no-repeat;
   border-radius: 30px;
   background-size: 100% 100%;
@@ -112,7 +112,7 @@ button:hover
   padding: 3% 20%;
   display: flex;
   flex-direction: column;
-  background-image: url(../Version_0.0.1/jutebag.png);
+  background-image: url(jutebag.png);
   background-repeat: no-repeat;
   border-radius: 30px;
   background-size: 100% 100%;
