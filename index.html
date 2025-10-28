@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>KJBG</title>
+      <link rel="stylesheet" href="styles.css"> 
+    </head>
+    <body>
+        <header>
+  <div class="content-wrap">
+    <img src="KJBH.png" width="50" height="50" alt="Logo">
+    <div class="buttons">
+      <button id="signupBtn">Sign Up</button>
+      <button id="signInBtn">Sign In</button>
+      <button id="myJuteBagBtn">My Jute Bag</button>
+      <button id="helpBtn">Help me!</button>
+      <button id="aboutBtn">About me!</button>
+    </div>
+  </div>
+</header>
+       
+        
+            <dialog id="signupDialog" >
+            <h1>Sign Up</h1>
+            <form id="signup" method="dialog" action="">
+                <label for="name" required >Name :</label> 
+                <input type="text" name="Name" id="name"><br><br>
+                <label for="phone" required >Phone Number :</label> 
+                <input type="tel" name="phone" id="phone"><br><br>
+                <fieldset>
+                    <legend>Address</legend>
+                <label for="honum" required >H.No :</label><input type="text" id="honum" name="housenumber"><br><br>
+                <label for="landmark">Land Mark (optional) :</label> <input type="text" id="landmark" name="landmark"><br><br>
+                <label for="street">Street :</label>
+                <select id="street" name="street" required >
+                    <option value="venkateshwaratemplearea">Venkateshwara Temple Area</option>
+                    <option value="reddystreet">Reddy Street</option>
+                    <option value="peddabazar">Pedda Bazar</option>
+                    <option value="shanthinagar">Shanthi Nagar</option>
+                    <option value="vidyanagar">Vidya Nagar</option>
+                    <option value="vimaltalkiesarea">Vimal Talkies Area</option>
+                    <option value="marketarea">Market Area</option>
+                    <option value="outsidesircilla">Outside Sircilla</option>
+                </select><br><br>
+                </fieldset>
+                <br><br>
+                <label for="password" required  >Create New Password :</label>
+                <input type="password" name="password" id="password"><br><br>
+                <button type="submit" name="submit">Sign Up!</button>
+            </form>
+            </dialog>
+
+
+            <dialog id="signInDialog" >
+            <h1>Sign In</h1>
+            <form id="signIn" method="dialog" action="">
+                <label for="phone" required >Enter Your Phone Number :</label> 
+                <input type="tel" name="phone" id="phone"><br><br>
+                <label for="signInPassword" required  >Enter your Password :</label>
+                <input type="password" name="signInPassword" id="signInPassword"><br><br>
+                <button type="submit" name="submit">Sign In!</button>
+            </form>
+            </dialog>
+
+
+            <dialog id="myJuteBagDialog" >
+            <h1>My Jute Bag</h1>
+            <form id="myJuteBag" method="dialog" action="">
+                <p>Oh dear! I'm empty, please fill me, let us do shopping in KJBH!</p>
+                
+            </form>
+            </dialog>
+
+            <dialog id="helpDialog" >
+            <h1>I'm here to help you!</h1>
+            <form id="help" method="dialog" action="">
+                <p>Monday to Saturday : 7:00AM to 10:00PM</p><br><br>
+                <p>KJBH MD Contact No : 7396848045</p>
+            </form>
+            </dialog>
+
+            <dialog id="aboutDialog"  >
+            <h1>About me!</h1>
+            <form id="about" method="dialog" action="">
+                <h1>MY Founder and his Vision</h1>
+                <p>He always had this desire to do something on his own, to start a business and make it work. 
+                    In the beginning, he tried a few small ventures, but nothing really went well. 
+                    Then one day, when he noticed how much plastic was being used everywhere, he got the idea to start a jute bag business. 
+                    Things were slowly picking up, but then COVID came and everything stopped. 
+                    It was a tough phase, but this time he didn’t give up. With a lot of patience and courage, he continued working on it. 
+                    Now, his business is running successfully. And even now, he doesn’t stop—he’s always thinking about new ideas and how to make things better</p>
+                <h1>My CEO and her Hard Work</h1>
+                <p>I have a responsibility to take care of this business and make sure everything runs smoothly. 
+                    From the beginning, I’ve been there through every up and down. 
+                    When he started this journey, I knew it wouldn’t be easy, but I stood by him and did everything I could to help. 
+                    Even during the toughest times, like when COVID hit, I tried to keep things going and support him in every way. 
+                    Now that the business is running well, I still make sure everything stays on track. 
+                    For me, it’s not just his dream anymore — it’s ours.</p>
+                <h1>My Director and his Strategies</h1>
+                <p>As a director, he plays a key role in shaping the business. 
+                    He’s the one behind the strategic decisions and new ideas that drive growth. 
+                    From planning and innovation to long-term vision, he’s always thinking ahead. 
+                    His ability to take risks and make thoughtful decisions has been a major reason behind the company’s steady progress.</p>
+                <h1>My Lovely Manager and his Boldness</h1>
+                <p>He stays with us even during the most demanding days. 
+                    He’s a bold person who knows how to handle tough situations and deal with difficult people calmly. 
+                    No matter how stressful things get, he always keeps his composure and motivates everyone around him to stay positive and focused.</p>
+            </form>
+            </dialog>
+        
+       <div class="top">
+        <a href="#online_xerox"> 
+        <img src="Xerox_Online.jpg" width="350" height="250" >
+        </a> 
+        <div class="inside-top"> 
+            <h1>Welcome</h1> 
+            <h4>To</h4> 
+            <h1>KJBH</h1> 
+            <p>Shopping World!</p> 
+        </div> <a href="#tailor"><img src="Tailor.jpg" width="350" height="250"/></a> 
+    </div>
+
+<div class="bottom"> 
+    <a href="#jutebag"><IMG src="Jutebags.jpg"width="400" height="300" /></a> 
+    <a href="#general"><img src="General.jpg" width="400" height="300" /></a> 
+</div>
+
+<div class="xerox">
+  <h1 id="online_xerox">Online Services + Xerox</a></h1>
+  <table border="1">
+    <tr>
+      <th>List of Online Services</th>
+      <th>Color Xerox</th>
+      <th>B/W Xerox</th>
+    </tr>
+    <tr>
+      <td>Each Photo</td>
+      <td>Rs.1</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Full Page Photo</td>
+      <td>Rs.10</td>
+      <td>Rs.5</td>
+    </tr>
+    <tr>
+      <td>Each Document</td>
+      <td>Rs.10</td>
+      <td>Rs.5</td>
+    </tr>
+    <tr>
+      <td>EAPCET / ECET Registration</td>
+      <td colspan="2">Rs.100</td>
+    </tr>
+    <tr>
+      <td>Train tickets / Bus tickets</td>
+      <td colspan="2">Rs.100</td>
+    </tr>
+    <tr>
+      <td>WhatsApp Print Each Page</td>
+      <td>Rs.10</td>
+      <td>Rs.5</td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Note:</b> Rates not listed above will be charged as per the services utilized.</td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Enjoy the Best Online Services only in KJBH! &nbsp; &nbsp;&nbsp; Thank You!</b></td>
+    </tr>
+  </table>
+</div>
+
+
+
+<div class="tailor">
+  <h1 id="tailor">Tailoring Services</a></h1>
+  <table border="1">
+    <tr>
+      <th>List of Tailoring Services</th>
+      <th>MRP</th>
+    </tr>
+    <tr>
+      <td>Single Saree Fall</td>
+      <td>Rs.50</td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Note:</b> Rates not listed above will be charged as per the services utilized.</td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Enjoy the Best Tailoring Services only in KJBH! &nbsp; &nbsp;&nbsp; Thank You!</b></td>
+    </tr>
+  </table>
+</div>
+
+<div class="general">
+  <h1 id="general">General Store</a></h1>
+  <table border="1">
+    <tr>
+      <th>List of General Items Available</th>
+      <th>MRP</th>
+    </tr>
+    <tr>
+      <td>Biscuits</td>
+      <td>Rs.10, Rs.5</td>
+    </tr>
+    <tr>
+      <td>Milk Products</td>
+      <td>Rs.15 to Rs.48</td>
+    </tr>
+    <tr>
+      <td>Soft Drinks</td>
+      <td>Rs.10 to Rs.98</td>
+    </tr>
+    <tr>
+      <td>Each Egg</td>
+      <td >Rs.7</td>
+    </tr>
+    <tr>
+      <td>Loose Items 250gr (Pulses, nuts, Suji)</td>
+      <td >Rs.12 to Rs.45</td>
+    </tr>
+    <tr>
+      <td>Pooja Items</td>
+      <td>Rs.2 to Rs.100</td>
+    </tr>
+    <tr>
+      <td>Cocunuts</td>
+      <td>Rs.35 to Rs.40</td>
+    </tr>
+    <tr>
+      <td>Soaps & Surfs (Body, Bowl, Cloths)</td>
+      <td>Rs.10 to Rs.40</td>
+    </tr>
+    <tr>
+      <td>Tooth Paste</td>
+      <td>Rs.10 to Rs.20</td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Note:</b> Rates not listed above will be charged as per the MRP on the Products.</td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Buy the Quality Products only in KJBH! &nbsp; &nbsp;&nbsp; Thank You!</b></td>
+    </tr>
+  </table>
+</div>
+
+
+<div class="jutebag">
+  <h1 id="jutebag">Jute Bag House</a></h1>
+  <table border="1">
+    <tr>
+      <th>List of Jute Bags Available</th>
+      <th>MRP</th>
+    </tr>
+    <tr>
+      <td>Small bag</td>
+      <td>Rs.50</td>
+    </tr>
+    <tr>
+      <td>Medium Size bag</td>
+      <td>Rs.120</td>
+    </tr>
+    <tr>
+      <td>Above Medium Size bag</td>
+      <td>Rs.150</td>
+    </tr>
+    <tr>
+      <td>Large bag</td>
+      <td >Rs.180</td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Note:</b> Rates not listed above will be charged as per the MRP on the Products.</td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Buy the Quality Products only in KJBH! &nbsp; &nbsp;&nbsp; Thank You!</b></td>
+    </tr>
+  </table>
+</div>
+
+      <footer>
+  <address>
+    <a href="https://maps.app.goo.gl/5NDSSyw59VCx3VAN8" target="_blank">
+    In front of Venkateshwara Swamy Temple, near Gandhi Statue,<br>
+    Sircilla, Rajanna Sircilla, Telangana, 505301
+    </a>
+  </address>
+  <p>Prop: S. Srilatha</p>
+  <p>GST Registered Seller</p>
+</footer>
+
+        <script>
+             const signupBtn = document.getElementById('signupBtn');
+            const signupDialog = document.getElementById('signupDialog');
+
+            signupBtn.addEventListener('click', () => {
+            signupDialog.showModal()
+            });
+            signupDialog.addEventListener('click', (event) => {
+        const rect = signupDialog.getBoundingClientRect();
+        if (
+            event.clientX < rect.left ||
+            event.clientX > rect.right ||
+            event.clientY < rect.top ||
+            event.clientY > rect.bottom
+        ) {
+            signupDialog.close();
+        }
+    });
+
+
+    const signInBtn = document.getElementById('signInBtn');
+            const signInDialog = document.getElementById('signInDialog');
+
+            signInBtn.addEventListener('click', () => {
+            signInDialog.showModal()
+            });
+            signInDialog.addEventListener('click', (event) => {
+        const rect = signInDialog.getBoundingClientRect();
+        if (
+            event.clientX < rect.left ||
+            event.clientX > rect.right ||
+            event.clientY < rect.top ||
+            event.clientY > rect.bottom
+        ) {
+            signInDialog.close();
+        }
+    });
+
+    const myJuteBagBtn = document.getElementById('myJuteBagBtn');
+const myJuteBagDialog = document.getElementById('myJuteBagDialog');
+
+myJuteBagBtn.addEventListener('click', () => {
+  myJuteBagDialog.showModal();
+});
+
+myJuteBagDialog.addEventListener('click', (event) => {
+  const rect = myJuteBagDialog.getBoundingClientRect();
+  if (
+    event.clientX < rect.left ||
+    event.clientX > rect.right ||
+    event.clientY < rect.top ||
+    event.clientY > rect.bottom
+  ) {
+    myJuteBagDialog.close();
+  }
+});
+
+
+     const helpBtn = document.getElementById('helpBtn');
+            const helpDialog = document.getElementById('helpDialog');
+
+            helpBtn.addEventListener('click', () => {
+            helpDialog.showModal()
+            });
+            helpDialog.addEventListener('click', (event) => {
+        const rect = helpDialog.getBoundingClientRect();
+        if (
+            event.clientX < rect.left ||
+            event.clientX > rect.right ||
+            event.clientY < rect.top ||
+            event.clientY > rect.bottom
+        ) {
+            helpDialog.close();
+        }
+    });
+
+    const aboutBtn = document.getElementById('aboutBtn');
+            const aboutDialog = document.getElementById('aboutDialog');
+
+            aboutBtn.addEventListener('click', () => {
+            aboutDialog.showModal()
+            });
+            
+        </script>
+    </body>
+</html>
