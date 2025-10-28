@@ -57,11 +57,45 @@ button:hover
   padding: 2% 4%;
  
  } 
-  .inside-top{ 
-    display: flex; 
-    align-items: center; 
-    flex-direction: column; 
-  } 
+ .inside-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1); /* subtle overlay effect */
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.inside-top h1 {
+  font-size: 3rem;
+  color: #222;
+  margin: 0.2rem 0;
+  letter-spacing: 1px;
+}
+
+.inside-top h3 {
+  font-size: 1.5rem;
+  color: #555;
+  margin: 0.3rem 0;
+  font-weight: normal;
+}
+
+.inside-top .brand {
+  color: #1f2c29; 
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+.inside-top .tagline {
+  font-size: 1.2rem;
+  color: #333;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
   .bottom{ 
     display: flex; 
     flex-direction: row; 
